@@ -103,4 +103,3 @@ The application provides a simple and user-friendly interface for translating te
 
 **Mani Kodali**
 
-Built as a learning project using React and RapidAPI.
